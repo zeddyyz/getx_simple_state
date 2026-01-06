@@ -1,0 +1,19 @@
+name: getx_simple_state
+description: A lightweight and simple state management solution extracted from GetX, focusing only on reactive state management.
+version: 1.0.0
+homepage: https://github.com/your-username/getx-simple-state
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
